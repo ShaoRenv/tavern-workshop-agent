@@ -1,5 +1,6 @@
 node_modules
 
+<<<<<<< HEAD
 # 构建产物（pnpm build / build:dev 生成）
 dist/
 
@@ -15,6 +16,8 @@ artifacts/
 # 扩展开发参考资料（本地离线副本，~60MB，都是别人的仓库，见 docs/README.md）
 docs/
 
+=======
+>>>>>>> 92a4eeb8c92456f26ed4e78221ed528d5501dd61
 .DS_Store
 Thumbs.db
 
